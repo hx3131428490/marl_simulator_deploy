@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e4921331-d0c6-463d-a673-527a8a0ae64b" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/marl_simulator_v2.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/env/communication.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/env/coop_follow_env.py" beforeDir="false" afterPath="$PROJECT_DIR$/marl_sim/env/coop_follow_env.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/env/env_wrappers.py" beforeDir="false" afterPath="$PROJECT_DIR$/marl_sim/env/env_wrappers.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/env/leader_controller.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/env/multi_car_env.py" beforeDir="false" afterPath="$PROJECT_DIR$/marl_sim/env/multi_car_env.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/env/multi_car_env_wo_comm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/env/onpolicy_adapter.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/env/reward.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/env/termination.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/football/Football_Env.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/CMakeLists.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/Hanabi_Env.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/clean_all.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/CMakeLists.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/canonical_encoders.cc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/canonical_encoders.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_card.cc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_card.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_game.cc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_game.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_hand.cc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_hand.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_history_item.cc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_history_item.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_move.cc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_move.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_observation.cc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_observation.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_state.cc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/hanabi_state.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/observation_encoder.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/util.cc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/hanabi_lib/util.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/pyhanabi.cc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/pyhanabi.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/hanabi/pyhanabi.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/MPE_env.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/core.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/environment.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/multi_discrete.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/rendering.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/scenario.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/scenarios/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/scenarios/simple_adversary.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/scenarios/simple_attack.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/scenarios/simple_crypto.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/scenarios/simple_crypto_display.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/scenarios/simple_push.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/scenarios/simple_reference.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/scenarios/simple_speaker_listener.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/scenarios/simple_spread.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/scenarios/simple_tag.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/mpe/scenarios/simple_world_comm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/starcraft2/SMACv2.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/starcraft2/SMACv2_modified.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/starcraft2/StarCraft2_Env.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/starcraft2/StarCraft2v2/distributions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/starcraft2/StarCraft2v2/starcraft2.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/starcraft2/StarCraft2v2/wrapper.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/starcraft2/multiagentenv.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/marl_sim/third_party/onpolicy/envs/starcraft2/smac_maps.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/actor_grad_norm/actor_grad_norm/events.out.tfevents.1769584060.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/actor_grad_norm/actor_grad_norm/events.out.tfevents.1769584452.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/actor_grad_norm/actor_grad_norm/events.out.tfevents.1769584868.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/actor_grad_norm/actor_grad_norm/events.out.tfevents.1769585193.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/actor_grad_norm/actor_grad_norm/events.out.tfevents.1769585368.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/actor_grad_norm/actor_grad_norm/events.out.tfevents.1769586061.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/actor_grad_norm/actor_grad_norm/events.out.tfevents.1769586949.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/actor_grad_norm/actor_grad_norm/events.out.tfevents.1769587017.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/average_episode_rewards/average_episode_rewards/events.out.tfevents.1769584060.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/average_episode_rewards/average_episode_rewards/events.out.tfevents.1769584452.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/average_episode_rewards/average_episode_rewards/events.out.tfevents.1769584868.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/average_episode_rewards/average_episode_rewards/events.out.tfevents.1769585193.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/average_episode_rewards/average_episode_rewards/events.out.tfevents.1769585368.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/average_episode_rewards/average_episode_rewards/events.out.tfevents.1769586061.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/average_episode_rewards/average_episode_rewards/events.out.tfevents.1769586949.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/average_episode_rewards/average_episode_rewards/events.out.tfevents.1769587017.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/critic_grad_norm/critic_grad_norm/events.out.tfevents.1769584060.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/critic_grad_norm/critic_grad_norm/events.out.tfevents.1769584452.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/critic_grad_norm/critic_grad_norm/events.out.tfevents.1769584868.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/critic_grad_norm/critic_grad_norm/events.out.tfevents.1769585193.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/critic_grad_norm/critic_grad_norm/events.out.tfevents.1769585368.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/critic_grad_norm/critic_grad_norm/events.out.tfevents.1769586061.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/critic_grad_norm/critic_grad_norm/events.out.tfevents.1769586949.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/critic_grad_norm/critic_grad_norm/events.out.tfevents.1769587017.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/dist_entropy/dist_entropy/events.out.tfevents.1769584060.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/dist_entropy/dist_entropy/events.out.tfevents.1769584452.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/dist_entropy/dist_entropy/events.out.tfevents.1769584868.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/dist_entropy/dist_entropy/events.out.tfevents.1769585193.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/dist_entropy/dist_entropy/events.out.tfevents.1769585368.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/dist_entropy/dist_entropy/events.out.tfevents.1769586061.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/dist_entropy/dist_entropy/events.out.tfevents.1769586949.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/dist_entropy/dist_entropy/events.out.tfevents.1769587017.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769580595.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769580622.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769580753.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769580765.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769580961.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769581082.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769581228.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769581535.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769582111.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769582133.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769582734.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769584057.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769584450.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769584864.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769585188.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769585363.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769585425.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769586056.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769586944.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769586999.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/events.out.tfevents.1769587011.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/policy_loss/policy_loss/events.out.tfevents.1769584060.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/policy_loss/policy_loss/events.out.tfevents.1769584452.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/policy_loss/policy_loss/events.out.tfevents.1769584868.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/policy_loss/policy_loss/events.out.tfevents.1769585193.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/policy_loss/policy_loss/events.out.tfevents.1769585368.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/policy_loss/policy_loss/events.out.tfevents.1769586061.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/policy_loss/policy_loss/events.out.tfevents.1769586949.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/policy_loss/policy_loss/events.out.tfevents.1769587017.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/ratio/ratio/events.out.tfevents.1769584060.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/ratio/ratio/events.out.tfevents.1769584452.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/ratio/ratio/events.out.tfevents.1769584868.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/ratio/ratio/events.out.tfevents.1769585193.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/ratio/ratio/events.out.tfevents.1769585368.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/ratio/ratio/events.out.tfevents.1769586061.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/ratio/ratio/events.out.tfevents.1769586949.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/ratio/ratio/events.out.tfevents.1769587017.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/value_loss/value_loss/events.out.tfevents.1769584060.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/value_loss/value_loss/events.out.tfevents.1769584452.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/value_loss/value_loss/events.out.tfevents.1769584868.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/value_loss/value_loss/events.out.tfevents.1769585193.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/value_loss/value_loss/events.out.tfevents.1769585368.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/value_loss/value_loss/events.out.tfevents.1769586061.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/value_loss/value_loss/events.out.tfevents.1769586949.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/logs/value_loss/value_loss/events.out.tfevents.1769587017.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/models/actor.pt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/mappo/check/models/critic.pt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/actor_grad_norm/actor_grad_norm/events.out.tfevents.1769583525.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/actor_grad_norm/actor_grad_norm/events.out.tfevents.1769583716.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/actor_grad_norm/actor_grad_norm/events.out.tfevents.1769585447.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/average_episode_rewards/average_episode_rewards/events.out.tfevents.1769583525.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/average_episode_rewards/average_episode_rewards/events.out.tfevents.1769583716.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/average_episode_rewards/average_episode_rewards/events.out.tfevents.1769585447.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/critic_grad_norm/critic_grad_norm/events.out.tfevents.1769583525.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/critic_grad_norm/critic_grad_norm/events.out.tfevents.1769583716.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/critic_grad_norm/critic_grad_norm/events.out.tfevents.1769585447.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/dist_entropy/dist_entropy/events.out.tfevents.1769583525.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/dist_entropy/dist_entropy/events.out.tfevents.1769583716.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/dist_entropy/dist_entropy/events.out.tfevents.1769585447.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/events.out.tfevents.1769582800.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/events.out.tfevents.1769583293.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/events.out.tfevents.1769583522.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/events.out.tfevents.1769583713.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/events.out.tfevents.1769585444.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/policy_loss/policy_loss/events.out.tfevents.1769583525.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/policy_loss/policy_loss/events.out.tfevents.1769583716.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/policy_loss/policy_loss/events.out.tfevents.1769585447.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/ratio/ratio/events.out.tfevents.1769583525.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/ratio/ratio/events.out.tfevents.1769583716.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/ratio/ratio/events.out.tfevents.1769585447.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/value_loss/value_loss/events.out.tfevents.1769583525.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/value_loss/value_loss/events.out.tfevents.1769583716.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/logs/value_loss/value_loss/events.out.tfevents.1769585447.DESKTOP-4GI90ED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/models/actor.pt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/StarCraft2/rmappo/check/models/critic.pt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/eval_coop_follow_mappo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/run_demo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/run_headless.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/run_headless_record.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/smoke_test.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/test_coop_logic.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/train_coop_follow.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/train_coop_follow.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_collision.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_communication.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_env_api.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_grid_map.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_kinematics.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_obstacles.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_trajectory.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_visibility.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5
+}]]></component>
+  <component name="ProjectId" id="38yEnweH0pOpjxcVKRSoWlrcO6Z" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-f27c65a3e318-JavaScript-PY-251.23774.444" />
+        <option value="bundled-python-sdk-890ed5b35930-d9c5bdb153f4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.23774.444" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="e4921331-d0c6-463d-a673-527a8a0ae64b" name="更改" comment="" />
+      <created>1769763582120</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769763582120</updated>
+      <workItem from="1769763584080" duration="4482000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
